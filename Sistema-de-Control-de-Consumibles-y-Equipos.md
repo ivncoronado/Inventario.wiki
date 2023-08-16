@@ -1,4 +1,4 @@
-**# # Sistema de Control de Consumibles y Equipos**
+**# Sistema de Control de Consumibles y Equipos**
 **## Inventario**
 
  **## Descripción del Proyecto**
