@@ -4,9 +4,9 @@ Welcome to the Inventario wiki!
 
 ### Requerimientos de instalacion
 
-1- JDK 11
-2- Algun IDE
-3- conectar alguna base de datos (para esto instale Wampserver para correr Mysql)
-4- Java EE
+- JDK 11
+- Algun IDE
+- conectar alguna base de datos (para esto instale Wampserver para correr Mysql)
+- Java EE
 
 
