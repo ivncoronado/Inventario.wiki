@@ -121,7 +121,6 @@
 
 > Si puedes acceder a MySQL a través de MySQL Workbench, la instalación se realizó correctamente.
 
-## Pasos de Instalación
 
 ### 1. Clonar el Repositorio:
 Puedes clonar un repositorio de GitHub.com en el equipo local o en un codespace, para que sea más fácil corregir conflictos de combinación, agregar o quitar archivos e insertar confirmaciones más grandes. Al clonar un repositorio, se copia el repositorio de GitHub.com en la máquina local o en una máquina virtual remota cuando se crea un codespace. Para más información sobre la clonación en un codespace, consulta "Creación de un codespace para un repositorio".
@@ -137,7 +136,7 @@ a. En GitHub.com, navega a la página principal del repositorio.
 b. Encima de la lista de archivos, haz clic en <>Código.
 
 c. Copia la dirección URL del repositorio.
-	-Para clonar el repositorio con HTTPS, en "HTTPS", haz clic en .
+	-Para clonar el repositorio con HTTPS, en "HTTPS", haz clic en copiar.
 	-Para clonar el repositorio mediante una clave SSH, incluido un certificado emitido por la entidad de certificación SSH de la organización, haz clic en SSH y 	luego en pegar.
 	-Para clonar un repositorio mediante GitHub CLI, haz clic en GitHub CLI y, después, en copiar.
 
