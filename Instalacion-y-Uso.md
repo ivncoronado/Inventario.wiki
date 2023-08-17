@@ -145,10 +145,10 @@ d. Abra Git Bash.
 e. Cambia el directorio de trabajo actual a la ubicación en donde quieres clonar el directorio.
 
 f. Escriba git clone y pegue la dirección URL que ha copiado antes.
-	git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
+	git clone [Repositorio](https://github.com/ivncoronado/Inventario.git)
 
 g. Presione Entrar para crear el clon local.
-	$ git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY
+	$ git clone [repositorio ](https://github.com/ivncoronado/Inventario.git)
 	> Cloning into `Spoon-Knife`...
 	> remote: Counting objects: 10, done.
 	> remote: Compressing objects: 100% (8/8), done.
