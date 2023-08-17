@@ -1,6 +1,6 @@
 
 
-### Requerimientos de instalacion
+##  **Requerimientos de instalacion**
 
 - JDK 11
 - Algun IDE
